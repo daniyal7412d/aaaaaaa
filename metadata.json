@@ -1,0 +1,7 @@
+{
+  "name": "Aria AI Assistant",
+  "description": "A voice-activated AI assistant with speaker authentication and Gemini-powered intelligence.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
